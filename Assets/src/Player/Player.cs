@@ -17,6 +17,11 @@ namespace Player
 			get;
 			private set;
 		}
+		public InputAction moveAction
+		{
+			get;
+			private set;
+		}
 
 		[Header("Components")]
 		public State currentState = State.Idle;
@@ -47,6 +52,9 @@ namespace Player
 			get; private set;
 		}
 
+		[Header("Stats")]
+		public float moveSpeed;
+
 		private void Awake()
 		{
 			rb = GetComponent<Rigidbody2D>();
@@ -58,6 +66,8 @@ namespace Player
 			animations = GetComponent<Animations>();
 
 			grappleAction = inputAction.FindActionMap("Player").FindAction("Grapple");
+			moveAction = inputAction.FindActionMap("Player").FindAction("Move");
+
 		}
 
 		private void OnEnable()
