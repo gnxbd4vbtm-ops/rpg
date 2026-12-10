@@ -1,0 +1,11 @@
+[*.cs]
+
+dotnet_naming_rule.fields_should_be_camel_case.severity = warning
+dotnet_naming_rule.fields_should_be_camel_case.symbols = fields
+dotnet_naming_rule.fields_should_be_camel_case.style = camel_case
+
+dotnet_naming_symbols.fields.applicable_kinds = field
+dotnet_naming_symbols.fields.applicable_accessibilities = *
+
+dotnet_naming_style.camel_case.capitalization = camel_case
+dotnet_diagnostic.IDE0051.severity = none
